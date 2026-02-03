@@ -1,0 +1,22 @@
+# Скопируйте этот файл в .env и заполните значения.
+# .env не коммитить в репозиторий.
+
+# --- Обязательно для работы агента ---
+OPENAI_API_KEY=your_proxyapi_or_openai_key
+
+# --- Опционально: модель и лимиты ---
+# OPENAI_BASE_URL=https://api.proxyapi.ru/openai/v1
+# CHAT_MODEL=gpt-4o-mini
+# MAX_COMPLETION_TOKENS=1500
+
+# --- Telegram-бот ---
+BOT_TOKEN=your_telegram_bot_token
+# AGENT_TIMEOUT=120
+
+# --- Курсы валют (инструмент convert_currency) ---
+# ACCESS_KEY=your_exchangerate_api_key
+# EXCHANGERATE_API_URL=http://api.exchangerate.host/convert
+
+# --- QR-коды (инструмент generate_qr_code) ---
+# QRCODER_API_KEY=your_qrcoder_api_key
+# QRCODER_API_URL=https://www.qrcoder.co.uk/api/v4/
